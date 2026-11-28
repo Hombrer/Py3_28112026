@@ -1,0 +1,20 @@
+### Django course 28112026
+
+Инструкция для запуска проекта
+
+1. Создать виртуальное окружение
+```bash
+python -m venv django_venv
+```
+2. Активировать виртуальное окружение
+```bash
+source django_venv/bin/activate
+```
+3. Установить библиотеки из файла `requirements.txt`
+```bash
+python -m pip install -r requirements.txt
+```
+4. Запуск сервера
+```bash
+python manage.py runserver
+```
