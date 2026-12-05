@@ -28,6 +28,21 @@ python manage.py runserver
 python manage.py shell_plus --ipython
 ```
 
+## Выгрузка и загрузка данных при работе с БД
+### Выгрузка данных
+```
+python manage.py dumpdata MainApp --indent 4 -o MainApp/fixtures/all_items.json
+```
+### Загрузка данных
+```
+python manage.py loaddata MainApp/fixtures/all_items.json
+```
+### Очистка БД, схема таблиц сохраняется
+```
+python manage.py flush
+```
+
+
 ### Дополнительно
 1. Полезное расширение для шаблонов: `django` 
 ```
