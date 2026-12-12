@@ -5,7 +5,8 @@
     "fields": {
         "name": "Кроссовки",
         "brand": "abibas",
-        "count": 10
+        "count": 10,
+        "description": "Кроссовки модные"
     }
 },
 {
@@ -14,7 +15,8 @@
     "fields": {
         "name": "Куртка кожаная",
         "brand": "nuke",
-        "count": 2
+        "count": 2,
+        "description": "Куртка из последней коллекции"
     }
 },
 {
@@ -23,7 +25,8 @@
     "fields": {
         "name": "Coca-cola 1 литр",
         "brand": "cucu-cola",
-        "count": 12
+        "count": 12,
+        "description": "Удобная крышка"
     }
 },
 {
@@ -32,7 +35,8 @@
     "fields": {
         "name": "Картофель фри",
         "brand": "potatoes",
-        "count": 0
+        "count": 0,
+        "description": "Большая порция"
     }
 },
 {
@@ -41,7 +45,8 @@
     "fields": {
         "name": "Кепка",
         "brand": "big_textil",
-        "count": 124
+        "count": 124,
+        "description": "Удобная, красивая"
     }
 }
 ]
