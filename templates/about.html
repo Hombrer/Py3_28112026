@@ -1,15 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=Ab, initial-scale=1.0">
-    <title>About</title>
-</head>
-<body>
-    <header>
-        / <a href="/"> Home </a> / <a href="/about"> About </a> / <a href="/items"> Items </a>
-    </header>
-    <hr>
+{% extends "base.html" %}
+
+{% block title %} About page {% endblock title %}
+
+{% block content %}
     <h1> Страница автора</h1>
     {# Пример комментария для шаблона #}
     {% comment %} Это тоже комментарий {% endcomment %}
@@ -18,6 +11,4 @@
     Фамилия: {{ author.last_name }}<br>
     телефон: {{ author.phone }} <br>
     email: {{ author.email }}<br>
-
-</body>
-</html>
+{% endblock content %}
