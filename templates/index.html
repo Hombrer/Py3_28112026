@@ -1,16 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Main page</title>
-</head>
-<body>
-    <header>
-        / <a href="/"> Home </a> / <a href="/about"> About </a> / <a href="/items"> Items </a>
-    </header>
-    <hr>
-    
+{% extends "base.html" %}
+
+{% block title %}
+    Main page
+{% endblock title %}
+
+{% block content %}
     <h1>Приветствую </h1>
 
     Меня зовут: <i> {{ name }} </i><br>
@@ -18,11 +12,5 @@
     <br>
     Это главная страница сайта <br>
     <i>Сайт пока в разработке ...</i>
-    <br>
-    <br>
-    <hr>
-    &copy<i> Petr Ivanov, Backend developer </i><br>
-    {# https://docs.djangoproject.com/en/6.1/ref/templates/builtins/#date #}
-    <i>{% now "d F Y" %}</i>
-</body>
-</html>
+{% endblock content %}
+
