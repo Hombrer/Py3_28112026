@@ -31,7 +31,13 @@ def get_item(request, item_id: int):
     except ObjectDoesNotExist: # Item.DoesNotExist 
         return render(request, "errors.html", {'errors': [f"Item with id={item_id} not found."]})
     else:
-        context = {"item": item}
+        colors = []
+        if item.colors.exists(): # есть ли хотя бы одно значение
+            colors = item.colors.all()
+        context = {
+            "item": item,
+            "colors": colors
+        }
         return render(request, "item_page.html", context)
     
 
